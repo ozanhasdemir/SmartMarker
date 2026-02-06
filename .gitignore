@@ -1,0 +1,25 @@
+# Environment Variables & Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Project Output
+output/*
+!output/.gitkeep
+
+# System Artifacts
+.DS_Store
+Thumbs.db
+
+# User Data (Do not commit)
+images/*
+watermarks/*
+!images/.gitkeep
+!watermarks/.gitkeep
